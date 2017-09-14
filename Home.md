@@ -1,9 +1,13 @@
+## Example
     <?php
     // Debug
     ini_set('display_errors', 1);
     
     // Configuration: Set file to include
-    $phpFile = __DIR__ . '/vendor/autoload.php';
+    // Direct
+    $phpFile = 'vendor/adibaba/zotero-api-client/src/ZoteroApiCurlRequest.php';
+    // Composer autoload
+    // $phpFile = __DIR__ . '/vendor/autoload.php';
     
     // Configuration: Set Zotero Api key
     // Set it here: https://www.zotero.org/settings/keys
